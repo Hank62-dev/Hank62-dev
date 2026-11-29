@@ -66,7 +66,7 @@ I don't just aim to write code that works today. I aim to build systems that are
 
 ## Experience
 
-**Frontend Developer Intern** · [VNZ Company (vnzdna technology)](https://github.com/TaskCoper)<br/>
+**Frontend Developer Intern** · [VNZ Company (vnzdna technology)]()<br/>
 `05/2026 – Present` · Vietnam
 
 Building production web frontends with **React** and **TypeScript** in a real product team — turning designs into responsive interfaces, integrating backend APIs, and shipping features through code review.
@@ -86,7 +86,7 @@ Building production web frontends with **React** and **TypeScript** in a real pr
 
 | | Role | Organization | Note |
 |:---|:---|:---|:---|
-| **Frontend Developer Intern** | Software Engineering | [VNZ Company · vnzdna technology](https://github.com/TaskCoper) | Since 05/2026 · BMT · Hoa Theo Mùa |
+| **Frontend Developer Intern** | Software Engineering | [VNZ Company · vnzdna technology]() | Since 05/2026 · BMT · Hoa Theo Mùa |
 | **Vice President** | Club Leadership | F-Code Club · FPT University HCMC | Since 05/2025 · Community direction · Technical activities · Events |
 | **Backend Developer** | Team Projects | Pegaxus · Meetly · SmartCenter | API design · Database modeling · Authentication · Team of 5 |
 | **Core Member** | Team Organization | [HKBDU](https://github.com/HKBDU) | Pegaxus · Meetly · SmartHome IoT · OCR · Shared auth module |
