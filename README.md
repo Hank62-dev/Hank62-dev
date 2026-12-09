@@ -218,7 +218,7 @@ Areas of focus: `RESTful API Design` &nbsp;`Database Modeling` &nbsp;`Authentica
 
 <div align="center">
 
-<img width="90%" src="https://raw.githubusercontent.com/Hank62-dev/Hank62-dev/main/profile-3d-contrib/profile-night-rainbow.svg"/>
+<img width="90%" src="https://raw.githubusercontent.com/Hank62-dev/Hank62-dev/main/profile-3d-contrib/profile-night-view.svg"/>
 
 </div>
 
