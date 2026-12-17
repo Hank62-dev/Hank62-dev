@@ -41,7 +41,7 @@
 
 ## About
 
-Software Engineering student at **FPT University HCMC**, building toward a career as a **Full-Stack and Mobile Developer**. I build apps end-to-end, with my core strength in the **backend**: designing APIs, modeling data, handling authentication and realtime communication with **ASP.NET Core** and **Node.js** — then connecting it all to clean **React / Next.js** frontends.
+Software Engineering student at **FPT University HCMC**, building toward a career as a **Full-Stack and Mobile Developer**. I build apps end-to-end, with my core strength in the **backend**: designing APIs, modeling data, handling authentication and realtime communication with **ASP.NET Core** and **Node.js** — then connecting it all to clean **React / Next.js** frontends, with a growing interest in interactive **3D and computer-vision** experiences in the browser.
 
 **Vice President of F-Code Club**, where I help lead a developer community built around real-world projects, technical growth and collaborative learning. **Champion of R.ODE Battle 2025**, because I enjoy high-pressure problem solving where both speed and clear thinking matter.
 
@@ -102,21 +102,41 @@ Building production web frontends with **React** and **TypeScript** in a real pr
 
 ## Projects
 
+### Featured Personal Projects
+
+Shipped and live — each one is open source with a public demo where noted.
+
+| Project | What it is | Stack | Links |
+|:---|:---|:---|:---|
+| **[Pinchcraft](https://github.com/Hank62-dev/pinchcraft)** | A 3D voxel builder you control with hand gestures through the webcam: pinch to place blocks, fist to carry, open hand to drop. Video is processed on-device and never uploaded. Exports to GLB and STL. | `React 19` `TypeScript` `Three.js` `MediaPipe` `Zustand` | [Demo](https://pinchcraft.vercel.app) |
+| **[Hertz](https://github.com/Hank62-dev/HertzApp)** | A music player that turns songs into visuals — shapes, letters and the seek bar move with the audio. Karaoke lyrics, adaptive colors from cover art, Audius and YouTube sources. | `React 19` `TypeScript` `Three.js` `GLSL` `Web Audio API` | [Demo](https://hertzapp.vercel.app) |
+| **[CineMoon](https://github.com/Hank62-dev/CineMoonWeb)** | Cinema booking demo with films projected on a 3D moon, a 3D auditorium to preview seats, and 10-minute seat holds that prevent double booking. | `Next.js 16` `NestJS` `Fastify` `PostgreSQL` `Drizzle` `Three.js` | [Demo](https://cinelune.vercel.app) |
+| **[WeatherApp](https://github.com/Hank62-dev/WeatherApp)** | A 3D sky drawn by shaders from the real forecast, with live rain, snow, fog and thunder, time travel along the temperature curve, and a 3D globe search. | `React 19` `Fastify` `Three.js` `GLSL` `MongoDB` | [Demo](https://solaceon.vercel.app) |
+| **[Sổ Trọ](https://github.com/Hank62-dev/SoTro)** | An offline-capable PWA for landlords: record electricity and water readings on the phone, auto-calculate amounts and generate VietQR receipts to share via Zalo. Pro tier activated by SePay webhook. | `Next.js 16` `ASP.NET Core 8` `PostgreSQL` `Dexie` `PWA` | [Demo](https://sotronhanh.vercel.app) |
+| **[TeeForge](https://github.com/Hank62-dev/WebsiteTeeForge)** | Browser-based 3D virtual try-on for tees, eyewear and headwear using face, pose and hand tracking on-device, with a storefront and cart. | `React 19` `Three.js` `MediaPipe` `Supabase` | — |
+| **[Portfolio · SpaceHank](https://github.com/Hank62-dev/Portfolio)** | My bilingual portfolio plus **SpaceHank**, a workspace with 25+ tools (notes, calendar, kanban, music, wallet…) that syncs across devices, works offline as a PWA, and ships as an **Android app** via Capacitor. Includes a realtime server and a Python RAG service. | `React` `Vite` `Node.js` `WebSockets` `FastAPI` `Capacitor` | [Site](https://hank62dev.vercel.app) · [Workspace demo](https://hank62dev.vercel.app/spacehank?demo) |
+
 ### Team Projects
 
-- **Pegaxus** · `SWP391 Capstone` `ASP.NET Core` `React` `TypeScript`: A **cross-border racehorse transport platform** covering bookings, route planning, quarantine compliance and billing. Capstone project of a 5-member team at FPT University — I own the **backend**: API architecture, database design and business logic for the booking-to-billing workflow. [Frontend repo](https://github.com/HKBDU/pegaxus-fe) <!-- TODO: thêm link repo backend nếu public -->
-- **[Meetly](https://github.com/HKBDU/Meetly)** · `TypeScript`: Group scheduling platform. Create an event, share a link, let everyone mark their availability, and the system automatically highlights the time slots that work best for the whole group. Backend Developer in a team of 5.
-- **[SmartCenter](https://github.com/SmartCenter-System/BE_SmartCenter)** · `C#` `ASP.NET Core` `TypeScript`: Full-stack management system split into a C# backend ([BE_SmartCenter](https://github.com/SmartCenter-System/BE_SmartCenter)) and a TypeScript frontend ([FE_SmartCenter](https://github.com/SmartCenter-System/FE_SmartCenter)). I built the backend API — endpoints, data layer and business rules. <!-- TODO: mô tả SmartCenter quản lý gì -->
+- **[Pegaxus](https://github.com/HKBDU/pegaxus-be)** · `SWP391 Capstone` `ASP.NET Core` `React` `TypeScript`: A **cross-border racehorse transport platform** covering bookings, route planning, compliance dossiers (quarantine and customs evidence) and billing. Capstone project of a 5-member team at FPT University — I own the **backend**: API architecture, database design and business logic across booking, compliance and invoicing, with realtime updates over SignalR, PostgreSQL + Redis, JWT / Google OAuth, SePay payments, Docker and GitHub Actions. [Backend repo](https://github.com/HKBDU/pegaxus-be) · [Frontend repo](https://github.com/HKBDU/pegaxus-fe)
+- **[Meetly](https://github.com/HKBDU/Meetly)** · `React` `ASP.NET Core` `SignalR` `PostgreSQL`: Group scheduling platform. Create an event, share a link, let everyone paint their availability, and a live heatmap highlights the time slots that work best for the whole group — no accounts needed. Includes a Chrome extension and English / Vietnamese support. Backend Developer in a team of 5. [Demo](https://meetly-soon.vercel.app)
+- **[SmartCenter](https://github.com/SmartCenter-System/BE_SmartCenter)** · `C#` `ASP.NET Core` `TypeScript`: Full-stack management system split into a C# backend ([BE_SmartCenter](https://github.com/SmartCenter-System/BE_SmartCenter)) and a TypeScript frontend ([FE_SmartCenter](https://github.com/SmartCenter-System/FE_SmartCenter)). I built the backend API — endpoints, data layer and business rules.
 - **[Accrue Merit](https://github.com/161seconds/accrue-merit)** · `React` `Three.js` `Express` `MongoDB`: Gamified mindfulness & karma web app featuring a **3D Karma Tree**, virtual wooden fish, incense simulation and daily spiritual tasks. Built in collaboration with [@161seconds](https://github.com/161seconds).
 - **[SmartHome IoT](https://github.com/HKBDU/SmartHome_IOT)** · `JavaScript` `IoT`: Smart home system built for the Internet of Things course — connecting devices to a web interface for monitoring and control.
 
+### Client & Small-Business Websites
+
+- **[Tiệm Ham Lầy](https://github.com/Hank62-dev/tiem-ham-lay-website)** · `React` `Express` `MongoDB` `JWT`: Handmade-accessories e-commerce site with a cart, gift flow, bank-transfer QR payment and an admin dashboard. The backend is the source of truth for prices, totals and order status, with idempotency keys against duplicate orders.
+- **[Chạm Ý](https://github.com/Hank62-dev/cham-y-website)** · `Node.js` `Vercel`: Business website with a separate backend, an admin area and an admin guide, deployed on Vercel. [Demo](https://chamyttsvlu.vercel.app/)
+- **[Dịu — Handmade Flowers](https://github.com/Hank62-dev/diu-handmade-flowers)** · `React` `Vite` `Express` `MongoDB`: Commercial website for a handmade flower shop with a product catalog, cart and checkout with backend order validation.
+
 ### Engineering Modules & Experiments
 
+- **[FPT Student RAG](https://github.com/Hank62-dev/fpt-student-rag)** · `Python` `FastAPI` `LlamaIndex` `Claude`: Question-answering assistant for FPT University students that answers from official FAP PDF documents (such as attendance regulations) and returns the source files with relevance scores.
 - **Realtime Location Tracking** · `ASP.NET Core` `SignalR` `React` `Geoapify`: Live GPS tracking feature that streams location updates from server to client over SignalR and renders them on an interactive map.
 - **[Authenticate with Google](https://github.com/Hank62-dev/Authenticate-with-Google)** · `C#` `ASP.NET Core` `OAuth 2.0`: Google sign-in integration for ASP.NET Core — OAuth flow, callback handling and user session management. Adopted into the [HKBDU](https://github.com/HKBDU/Authenticate-with-Google) team organization and forked by other developers.
-- **[Ritual Server](https://github.com/Hank62-dev/Ritual-Server)** · `TypeScript` `Node.js`: Server-side service written in TypeScript. <!-- TODO: mô tả server này làm gì -->
+- **[Ritual Server](https://github.com/Hank62-dev/Ritual-Server)** · `TypeScript` `NestJS` `Node.js`: NestJS backend service with an event-reminder feature and a feature-access guide.
 - **[OCR Testing](https://github.com/HKBDU/Optical-Character-Recognition-Testing)** · `Python`: Experiments with Optical Character Recognition — extracting text from images, scanned documents and PDFs.
-- **[Personal Portfolio](https://hank62dev.vercel.app/)** · `Next.js` `Vercel`: My personal site showcasing projects, skills and experience.
 
 <br/>
 
@@ -151,7 +171,7 @@ Building production web frontends with **React** and **TypeScript** in a real pr
 >
 > *Code that works is the minimum. Code that a team can maintain and scale is the goal.*
 
-Areas of focus: `RESTful API Design` &nbsp;`Database Modeling` &nbsp;`Authentication & Authorization` &nbsp;`Realtime Systems` &nbsp;`Team Collaboration (Git Flow)`
+Areas of focus: `RESTful API Design` &nbsp;`Database Modeling` &nbsp;`Authentication & Authorization` &nbsp;`Realtime Systems` &nbsp;`Interactive 3D on the Web` &nbsp;`Team Collaboration (Git Flow)`
 
 <br/>
 
@@ -163,21 +183,23 @@ Areas of focus: `RESTful API Design` &nbsp;`Database Modeling` &nbsp;`Authentica
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,ts,nodejs,express,react,nextjs,tailwind,mysql,postgres,mongodb,redis,docker,git,figma&theme=dark&perline=15" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,ts,nodejs,express,nestjs,react,nextjs,vite,tailwind,threejs,mysql,postgres,mongodb,redis,supabase,py,fastapi,docker,git,figma&theme=dark&perline=11" />
 
 <br/><br/>
 
 | Layer | Technologies |
 |:---|:---|
 | **Primary Languages** | C# · TypeScript · JavaScript |
-| **Backend** | ASP.NET Core · .NET · Node.js · Express.js |
-| **Realtime & Auth** | SignalR · JWT · OAuth 2.0 (Google) |
-| **Frontend** | React · Next.js · Tailwind CSS · Bootstrap · HTML5 · CSS3 |
-| **Database & Cache** | MySQL · PostgreSQL · MongoDB · Redis |
-| **Infrastructure & Deploy** | Docker · Vercel · Render |
-| **Other Languages** | Java · C++ · C · Python |
-| **Tooling** | Git · GitHub · Figma · DBeaver · CMake |
-| **Currently Learning** | Mobile Development |
+| **Backend** | ASP.NET Core · .NET · Node.js · Express.js · NestJS · Fastify |
+| **Realtime & Auth** | SignalR · WebSockets · JWT · OAuth 2.0 (Google) |
+| **Frontend** | React · Next.js · Vite · Tailwind CSS · shadcn/ui · Zustand · TanStack Query · Bootstrap |
+| **3D & Vision** | Three.js · React Three Fiber · GLSL shaders · MediaPipe |
+| **Database & Cache** | MySQL · PostgreSQL · MongoDB · Redis · Supabase · EF Core · Drizzle |
+| **AI / Data** | Python · FastAPI · LlamaIndex (RAG) |
+| **Infrastructure & Deploy** | Docker · GitHub Actions · Vercel · Render · Netlify |
+| **Other Languages** | Java · C++ · C |
+| **Tooling** | Git · GitHub · Figma · DBeaver · CMake · pnpm |
+| **Currently Learning** | Mobile Development (Android via Capacitor) |
 
 </div>
 
@@ -191,7 +213,8 @@ Areas of focus: `RESTful API Design` &nbsp;`Database Modeling` &nbsp;`Authentica
 
 - Working as a **Frontend Developer Intern** at **VNZ Company**, building BMT and Hoa Theo Mùa
 - Building the backend for **Pegaxus**, my SWP391 capstone project
-- Implementing **realtime location tracking** with ASP.NET Core SignalR
+- Growing **SpaceHank** and my portfolio into a cross-platform workspace with an Android app
+- Experimenting with interactive 3D and gesture control in the browser (**Pinchcraft**, **TeeForge**, **Hertz**)
 - Expanding into **mobile development** to deliver complete end-to-end products
 - Leading technical activities at **F-Code Club**
 
